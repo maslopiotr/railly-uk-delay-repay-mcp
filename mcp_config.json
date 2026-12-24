@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "railly": {
+      "url": "https://myrailbuddy.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RAILLY_MCP_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "RAILLY_MCP_TOKEN",
+          "title": "Railly MCP Token",
+          "description": "Your read-only Railly MCP bearer token (starts with rly_). Sign in at https://myrailbuddy.com/ai-agent to generate one; it is shown only once."
+        }
+      ]
+    }
+  }
+}
